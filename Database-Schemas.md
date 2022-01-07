@@ -1,4 +1,5 @@
-![Database Schema](https://user-images.githubusercontent.com/86331220/148610647-d9811dd7-6b17-4f83-96a4-d030f34828ec.png)
+![Database Schema](https://user-images.githubusercontent.com/86331220/148611457-2b99871f-5925-4192-95dd-159c26ceb28b.png)
+
 
 ## Users
 | Column Name    | Datatype      | Constraints      |
@@ -20,14 +21,19 @@
 | createdAt   | TIMESTAMP   | NOT NULL     |
 | updatedAt   | TIMESTAMP   | NOT NULL     |
 
-- `userId` references `Users` table
-- `isPublic` has default of `false`
+- `userId` references `Users`
+
 
 ## Notes
 | Column Name | Datatype  | Constraints  |
 |-------------|-----------|--------------|
 | id          | INTEGER   | PK, NOT NULL |
-| content     | TEXT      | NOT NULL     |
-| createdAt   | TIMESTAMP | NOT NULL     |
 | userId      | INTEGER   | NOT NULL, FK |
-| wishListId  | INTEGER   | NOT NULL, FK |
+| notebookId  | INTEGER   | NOT NULL, FK |
+| title       | STRING    | NOT NULL     |
+| content     | STRING    | NOT NULL     |
+| createdAt   | TIMESTAMP | NOT NULL     |
+| updatedAt   | TIMESTAMP | NOT NULL     |
+
+- `userId` references `Users`
+- `notebookId` references `Notebook`
