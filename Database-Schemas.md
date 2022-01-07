@@ -1,0 +1,1 @@
+Schemas used for the Pixelnote database.
