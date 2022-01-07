@@ -1,6 +1,8 @@
 # MVP List
 
-Pixelnote is a [Evernote](https://evernote.com/) clone, that allows users to create notebooks to create and store their notes in.
+Pixelnote is a [Evernote](https://evernote.com/) clone, that allows users to create personal notes as well as store them in notebooks, designed as an homage to the 64-bit video game style.
+
+
 
 ## 1. New account creation, log in, and log out
 - Users can sign up, log in, and log out.
