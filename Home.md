@@ -4,4 +4,6 @@ Pixelnote is a [Evernote](https://evernote.com/) clone, that allows users to cre
 
 ## [Feature List](https://github.com/KBariso/Pixelnote/wiki/Features-List)
 
-List of feature for users of Pixelnote
+List of features for users of Pixelnote
+
+## [Database Schema](https://github.com/KBariso/Pixelnote/wiki/Database-Schemas)
