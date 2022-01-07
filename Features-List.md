@@ -18,4 +18,4 @@ Pixelnote is a [Evernote](https://evernote.com/) clone, that allows users to cre
 - Logged in users can edit and delete their own notes.
 - Logged in users can see all their personal notes.
 
-## 5. Hosting on Heroku
+## 4. Hosting on Heroku
